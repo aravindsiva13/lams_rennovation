@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LAMS - Leave and Attendance Management System Documentation</title>
+    <style>
+      :root {
+        --primary-color: #3a5a8b;
+        --secondary-color: #5d7a9c;
+        --text-color: #2c3e50;
+        --background-color: #f4f3ed;
+        --accent-color: #e9ad28;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+        line-height: 1.6;
+        color: var(--text-color);
+        background-color: var(--background-color);
+        font-size: 16px;
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+
+      .documentation-container {
+        background-color: white;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+        padding: 30px;
+      }
+
+      h1 {
+        color: var(--primary-color);
+        border-bottom: 3px solid var(--accent-color);
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+        font-size: 2rem;
+        text-align: center;
+      }
+
+      h2 {
+        color: var(--secondary-color);
+        border-bottom: 2px solid var(--accent-color);
+        padding-bottom: 8px;
+        margin: 25px 0 15px;
+        font-size: 1.5rem;
+      }
+
+      h3 {
+        color: var(--text-color);
+        margin: 20px 0 10px;
+        font-size: 1.2rem;
+        font-weight: 600;
+      }
+
+      ul,
+      ol {
+        margin-left: 30px;
+        margin-bottom: 15px;
+      }
+
+      ul li,
+      ol li {
+        margin-bottom: 8px;
+        line-height: 1.5;
+        position: relative;
+        padding-left: 10px;
+      }
+
+      ul li::before {
+        content: "•";
+        color: var(--accent-color);
+        position: absolute;
+        left: -15px;
+        font-weight: bold;
+      }
+
+      .section {
+        margin-bottom: 25px;
+      }
+
+      .module-description {
+        background-color: var(--background-color);
+        border-left: 4px solid var(--primary-color);
+        padding: 15px;
+        margin-bottom: 15px;
+        border-radius: 0 4px 4px 0;
+      }
+
+      .version-info {
+        text-align: center;
+        margin-top: 30px;
+        padding: 10px;
+        background-color: var(--background-color);
+        border-radius: 6px;
+        font-size: 0.9rem;
+        color: var(--text-color);
+      }
+
+      @media print {
+        body {
+          background-color: white;
+          color: black;
+        }
+
+        .documentation-container {
+          box-shadow: none;
+          padding: 0;
+        }
+      }
+
+      @media screen and (max-width: 600px) {
+        body {
+          padding: 10px;
+        }
+
+        .documentation-container {
+          padding: 15px;
+        }
+
+        h1 {
+          font-size: 1.5rem;
+        }
+
+        h2 {
+          font-size: 1.3rem;
+        }
+
+        h3 {
+          font-size: 1.1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="documentation-container">
+      <h1>Leave and Attendance Management System (LAMS)</h1>
+
+      <div class="section" id="system-overview">
+        <h2>1. System Overview</h2>
+        <p>
+          LAMS makes work tracking easy. It helps teams know who's working,
+          who's on leave, and keeps everything running smoothly.
+        </p>
+      </div>
+
+      <div class="section" id="user-roles">
+        <h2>2. User Roles</h2>
+
+        <h3>2.1 Employee</h3>
+        <ul>
+          <li>Check-in and check-out</li>
+          <li>Submit leave requests</li>
+          <li>View leave balance</li>
+          <li>Track attendance history</li>
+        </ul>
+
+        <h3>2.2 Manager</h3>
+        <ul>
+          <li>Approve/reject leave requests</li>
+          <li>View team attendance</li>
+          <li>View team leave balance</li>
+          <li>View team members</li>
+        </ul>
+
+        <h3>2.3 HR Administrator</h3>
+        <ul>
+          <li>User management</li>
+          <li>Department management</li>
+          <li>Leave type management</li>
+          <li>Attendance type management</li>
+          <li>Holiday management</li>
+          <li>Bulk attendance updates</li>
+          <li>Attendance management</li>
+          <li>Employee leave balance management</li>
+          <li>Approve/reject leave requests</li>
+        </ul>
+      </div>
+
+      <div class="section" id="key-modules">
+        <h2>3. Key Modules</h2>
+
+        <div class="module-description">
+          <h3>3.1 Attendance Management</h3>
+          <p>Track work hours easily. See who's working where and when.</p>
+        </div>
+        <ul>
+          <li>Digital check-in/check-out system</li>
+          <li>Multiple attendance types (Office/Work From Home)</li>
+          <li>Bulk attendance management</li>
+          <li>Daily and monthly attendance views</li>
+        </ul>
+
+        <div class="module-description">
+          <h3>3.2 Leave Management</h3>
+          <p>Quick leave requests. Simple approvals. Easy tracking.</p>
+        </div>
+        <ul>
+          <li>Leave request submission</li>
+          <li>Multiple leave types support</li>
+          <li>Real-time leave balance tracking</li>
+          <li>Multi-level approval workflow</li>
+          <li>Retrospective leave requests</li>
+          <li>Flexible leave options (full-day/half-day)</li>
+        </ul>
+
+        <div class="module-description">
+          <h3>3.3 Leave Balance Management</h3>
+          <p>
+            Advanced tools for managing and tracking employee leave balances
+            with precision.
+          </p>
+        </div>
+        <ul>
+          <li>Bulk leave balance updates</li>
+          <li>Adjust leave balances in detail for each employee</li>
+          <li>Multi-employee selection</li>
+          <li>Comprehensive balance analysis</li>
+        </ul>
+
+        <div class="module-description">
+          <h3>3.4 Leave Type Management</h3>
+          <p>
+            Customize and manage leave types to fit your organization's unique
+            requirements.
+          </p>
+        </div>
+        <ul>
+          <li>Add, edit, and delete leave types</li>
+          <li>Define leave type properties</li>
+        </ul>
+
+        <div class="module-description">
+          <h3>3.5 Department Management</h3>
+          <p>Organize teams. Assign leaders. Manage structure.</p>
+        </div>
+        <ul>
+          <li>Add, edit, and delete departments</li>
+          <li>Assign department heads</li>
+        </ul>
+
+        <div class="module-description">
+          <h3>3.6 Attendance Type Management</h3>
+          <p>Flexible work options. Match how your team works.</p>
+        </div>
+        <ul>
+          <li>Add, edit, and delete attendance types</li>
+          <li>Configure attendance type properties</li>
+        </ul>
+
+        <div class="module-description">
+          <h3>3.7 Holiday Management</h3>
+          <p>Manage company holidays. Keep everyone informed.</p>
+        </div>
+        <ul>
+          <li>Add, edit, and delete holidays</li>
+          <li>Support for multiple holiday types</li>
+        </ul>
+
+        <div class="module-description">
+          <h3>3.8 Support System</h3>
+          <p>
+            Efficient ticket management to address user queries and
+            system-related issues.
+          </p>
+        </div>
+        <ul>
+          <li>Create and track support tickets</li>
+          <li>Ticket categorization</li>
+          <li>Priority-based management</li>
+        </ul>
+      </div>
+
+      <div class="version-info">
+        <p>LAMS Documentation - Version 1.0</p>
+        <p>Last Updated: <span id="last-updated"></span></p>
+      </div>
+    </div>
+
+    <script>
+      // Update last updated date
+      document.getElementById("last-updated").textContent =
+        new Date().toLocaleDateString();
+    </script>
+  </body>
+</html>
